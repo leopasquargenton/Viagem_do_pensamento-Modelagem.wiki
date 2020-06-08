@@ -38,8 +38,3 @@ Modelo de dados é representado por 2 coleções (user e trip). São atribuidos 
      "deleted": "false",
 
  }`
-
----
-
-### Authentication
-
